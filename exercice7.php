@@ -24,7 +24,7 @@ function calculateTTC(float $prix, float $tva):float
 </head>
 <body>
     <ul>
-        <li>pc portable dell :<?= calculateTTC(1000,20) ?> euros</li>
+        <li>Iphone 18 :<?= calculateTTC(1000,20) ?> euros</li>
 
 
 
